@@ -40,3 +40,9 @@ Next steps
 
 - Adjust DB credentials in `php/db.php` or export `DB_*` env vars.
 - Optionally configure a reverse proxy to serve SvelteKit and PHP together.
+
+Deploy example
+
+- **Example URL:** https://lif-web.onrender.com — this is how your site might appear when deployed to Render.
+- To deploy on Render: push this repo to a Git remote, create a Web Service for the SvelteKit app (Node), and a separate Web Service or static site for the `php/` endpoints (or host PHP behind a separate service). Ensure the DB (MySQL/MariaDB) is available and update `php/db.php` with the credentials or use environment variables on Render.
+
